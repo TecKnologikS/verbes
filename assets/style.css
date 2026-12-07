@@ -179,3 +179,4 @@ footer.site p { margin: 8px 0 0; }
   .wrap::before { left: 18px; }
   .verb-card dd { font-size: 22px; }
 }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
